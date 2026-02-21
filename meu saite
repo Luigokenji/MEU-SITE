@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para o amor da minha vida</title>
+    <style>
+        h2{
+            font-family: Arial;
+            font-size: 20pt;
+            color: rgb(255, 255, 255);
+        }
+        h1{
+            font-family: Arial;
+            color: rgb(255, 110, 110);
+            font-size: 40pt;
+            text-shadow: 2px 2px 2px rgb(0, 0, 0);
+        }
+        img[src="imagens/lola.jpg"]{
+            width: 200px;
+            height: 300px; 
+           }
+           img[src="imagens/coração.png"]{
+            width: 80px;
+            height: 70px; 
+            
+           }
+           body{
+            background-color: rgb(252, 123, 252);
+           }
+        
+
+           
+
+    </style>
+</head>
+<body>
+         <h1>Museu do meu coração</h1>
+         <h2>Eis aqui a mais bela obra ja esculpida pela humanidade ⬇ </h2>
+         <img src="imagens/lola.jpg" alt="Lola">      
+         <img src="imagens/coração.png" alt="Coração">
+</body>    
+</html>
